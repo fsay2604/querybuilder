@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/querybuilder",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\QueryBuilder\\": "app/",
+            "Modules\\QueryBuilder\\Database\\Factories\\": "database/factories/",
+            "Modules\\QueryBuilder\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\QueryBuilder\\Tests\\": "tests/"
+        }
+    }
+}

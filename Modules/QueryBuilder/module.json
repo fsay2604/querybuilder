@@ -1,0 +1,11 @@
+{
+    "name": "QueryBuilder",
+    "alias": "querybuilder",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\QueryBuilder\\Providers\\QueryBuilderServiceProvider"
+    ],
+    "files": []
+}
